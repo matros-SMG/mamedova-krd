@@ -28,7 +28,7 @@
 
   // ---- сообщение в мессенджер
   const brand = (document.querySelector(".s-bar__brand") || {}).textContent || "";
-  let message = "Здравствуйте! Пишу с сайта «" + brand.trim() + "».";
+  let message = "Здравствуйте! Пишу с сайта \"" + brand.trim() + "\".";
   const bubble = document.querySelector("[data-s-bubble]");
   const setMessage = (t) => { message = t; if (bubble) bubble.textContent = t; };
   const isSlot = (s) => !s || /\{\{/.test(s);

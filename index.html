@@ -246,9 +246,9 @@
   <section class="s-section s-reveal">
     <header class="s-section__head s-section__head--reviews"><h2>Отзывы с Яндекс.Карт</h2><p class="s-reviews__rating"><span class="s-reviews__num">4,9</span><span class="s-reviews__stars" style="--r: 4.9" aria-label="рейтинг 4,9 из 5"></span><span class="s-reviews__count">31 отзыв</span><a class="s-reviews__all" href="https://yandex.ru/maps/org/viktoriya_mamedova/105655814216/" target="_blank" rel="noopener">Читать все отзывы на Яндекс.Картах</a></p></header>
     <ul class="s-reviews">
-      <li><blockquote>«девочка на все руки мастер, сделала все аккуратно и красиво на мои проблемные ногти, все стирильно и одноразовые материалы»</blockquote><p class="s-reviews__who">Ангелина Атюцкая · 4 ноября 2026</p></li>
-      <li><blockquote>«Мастер Виктория профессионал и очень приятная девушка) Записалась на наращивание, все прошло быстро и аккуратно, маникюр получился красивый спасибо большое за отличные ногти , буду рада записаться ещё раз»</blockquote><p class="s-reviews__who">Мадина А. · 4 сентября 2026</p></li>
-      <li><blockquote>«Записалась онлайн.Мастер очень аккуратно сделала маникюр.Мне понравилось ,буду приходить еще»</blockquote><p class="s-reviews__who">Екатерина П. · 29 июня 2026</p></li>
+      <li><blockquote>"девочка на все руки мастер, сделала все аккуратно и красиво на мои проблемные ногти, все стирильно и одноразовые материалы"</blockquote><p class="s-reviews__who">Ангелина Атюцкая · 4 ноября 2026</p></li>
+      <li><blockquote>"Мастер Виктория профессионал и очень приятная девушка) Записалась на наращивание, все прошло быстро и аккуратно, маникюр получился красивый спасибо большое за отличные ногти , буду рада записаться ещё раз"</blockquote><p class="s-reviews__who">Мадина А. · 4 сентября 2026</p></li>
+      <li><blockquote>"Записалась онлайн.Мастер очень аккуратно сделала маникюр.Мне понравилось ,буду приходить еще"</blockquote><p class="s-reviews__who">Екатерина П. · 29 июня 2026</p></li>
     </ul>
     <div class="s-ya-more">
       <a class="s-ya-more__btn" href="https://yandex.ru/maps/org/viktoriya_mamedova/105655814216/" target="_blank" rel="noopener"><span class="s-ya-more__stars" aria-hidden="true">★★★★★</span><b>4,9</b><span>31 отзыв · читать все отзывы на Яндекс.Картах</span></a>
@@ -333,7 +333,7 @@
   // только ВК: копируем готовую фразу, ссылка сама открывает чат в новой вкладке
   $("[data-pick-vk]").forEach((a) => a.addEventListener("click", async () => {
     const brand = ((document.querySelector(".s-bar__brand") || {}).textContent || "").trim();
-    const text = "Здравствуйте! Хочу записаться" + (brand ? " в «" + brand + "»" : "") + ". Оттенок - " + pick.shade.toLowerCase() + ", форма - " + pick.shape.toLowerCase() + ".";
+    const text = "Здравствуйте! Хочу записаться" + (brand ? " в \"" + brand + "\"" : "") + ". Оттенок - " + pick.shade.toLowerCase() + ", форма - " + pick.shape.toLowerCase() + ".";
     try { await navigator.clipboard.writeText(text); } catch (_) {}
     $("[data-pick-copied]").forEach((n) => { n.hidden = false; setTimeout(() => (n.hidden = true), 8000); });
   }));
